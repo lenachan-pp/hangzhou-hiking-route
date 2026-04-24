@@ -20,8 +20,9 @@ export type RouteSpot = {
 };
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+const routeMapFile = process.env.NEXT_PUBLIC_ROUTE_MAP_FILE ?? "jiuxi-route-map.jpg";
 
-export const routeMapImage = `${basePath}/images/jiuxi-route-map.jpg`;
+export const routeMapImage = `${basePath}/images/${routeMapFile}`;
 export const routeMapFallbackImage = `${basePath}/images/route-map-placeholder.svg`;
 
 export const routeNodes = [
