@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-label="九溪到梅家坞路线占位图">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8f3df"/>
+      <stop offset="0.56" stop-color="#edf4e8"/>
+      <stop offset="1" stop-color="#dcebcf"/>
+    </linearGradient>
+    <linearGradient id="ridge" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#8fb8a5"/>
+      <stop offset="1" stop-color="#5f8b43"/>
+    </linearGradient>
+    <filter id="soften" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#sky)"/>
+  <circle cx="1030" cy="180" r="120" fill="#e6d6b8" opacity="0.55" filter="url(#soften)"/>
+  <circle cx="170" cy="300" r="150" fill="#bfd5ac" opacity="0.5" filter="url(#soften)"/>
+  <path d="M0 925 C150 800 271 845 405 723 C548 593 675 620 816 496 C953 374 1068 335 1200 226 L1200 1500 L0 1500 Z" fill="#cddfb9" opacity="0.86"/>
+  <path d="M0 1045 C161 944 305 955 443 836 C590 708 728 756 876 632 C1005 525 1099 491 1200 410 L1200 1500 L0 1500 Z" fill="url(#ridge)" opacity="0.76"/>
+  <path d="M0 1165 C184 1105 314 1117 491 1010 C672 902 815 932 976 820 C1070 755 1138 735 1200 700 L1200 1500 L0 1500 Z" fill="#466d32" opacity="0.72"/>
+  <path d="M132 1058 C282 924 372 986 474 850 C569 724 699 787 786 648 C888 484 1005 482 1114 352" fill="none" stroke="#fbf7ea" stroke-width="22" stroke-linecap="round" stroke-dasharray="1 42"/>
+  <path d="M132 1058 C282 924 372 986 474 850 C569 724 699 787 786 648 C888 484 1005 482 1114 352" fill="none" stroke="#2f5b3a" stroke-width="8" stroke-linecap="round" stroke-dasharray="20 24" opacity="0.82"/>
+  <g fill="#fbf7ea" stroke="#39572b" stroke-width="6">
+    <circle cx="132" cy="1058" r="28"/>
+    <circle cx="305" cy="943" r="28"/>
+    <circle cx="474" cy="850" r="28"/>
+    <circle cx="650" cy="744" r="28"/>
+    <circle cx="842" cy="590" r="28"/>
+    <circle cx="1114" cy="352" r="28"/>
+  </g>
+  <g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#1e3328" font-weight="700">
+    <text x="170" y="1110" font-size="34">九溪公交站</text>
+    <text x="344" y="926" font-size="34">九溪烟树</text>
+    <text x="513" y="876" font-size="34">九溪十八涧</text>
+    <text x="690" y="725" font-size="34">龙井村</text>
+    <text x="677" y="585" font-size="34">十里琅珰</text>
+    <text x="892" y="345" font-size="34">梅家坞</text>
+  </g>
+  <g fill="#1e3328" font-family="Songti SC, STSong, serif" text-anchor="middle">
+    <text x="600" y="155" font-size="62" font-weight="700">九溪 · 龙井 · 十里琅珰 · 梅家坞</text>
+    <text x="600" y="222" font-size="30" opacity="0.72">请将你的游览图放到 public/images/jiuxi-route-map.jpg</text>
+  </g>
+</svg>
